@@ -1,15 +1,4 @@
 # PE
-Static triage tool for Windows PE files. Headers, imports, sections, resources,
-version info, rich header, embedded PE carving, framework fingerprints
-(Rust / Electron / Tauri), optional capstone disassembly, and YARA -- all in
-one JSON report.
-The target file is never executed. Everything is read-only parsing.
-This started as a throwaway script for quickly figuring out what a binary
-actually is before deciding it's worth a deeper look. It grew. One lesson is
-baked into everything it does: bare strings lie. A packer rule that fires on
-the substring "MPRESS" will match every app that ever prints a
-`COMPRESSION_ERROR`. There's a whole write-up about that in
-[docs/case-study-mpress-fp.md](docs/case-study-mpress-fp.md).
 ## requirements
 - Python 3.8+
 - `pip install pefile capstone yara-python` (pefile is required; capstone and
