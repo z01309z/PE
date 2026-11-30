@@ -86,4 +86,4 @@ regression test for the case study: a clean PE with `UPX!` buried at offset
 
 ## license
 
-MIT -- see [LICENSE](LICENSE).
+MIT - see [LICENSE](LICENSE).
